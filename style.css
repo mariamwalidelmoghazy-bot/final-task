@@ -1,0 +1,21 @@
+body{
+background-color:	#C0C0C0;
+}
+h2{
+    color: 	#800000;
+    font-size: large;
+}
+h3{
+    color: blueviolet;
+    text-decoration: underline;
+}
+p{
+    text-align: center;
+    color:#008080;
+padding: 2px;
+margin: 15px;
+font-weight: bold;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+line-height: 1.7;
+}
+
